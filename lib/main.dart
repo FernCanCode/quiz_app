@@ -1,13 +1,24 @@
 import 'package:flutter/material.dart';
-import 'package:quiz_app/gradient_container.dart';
+import 'package:quiz_app/start_screen.dart';
 
-void main(){
+void main() {
   runApp(
-    const MaterialApp(
+    MaterialApp(
       home: Scaffold(
-      body: GradientContainer(Color.fromARGB(255, 50, 36, 248), Color.fromARGB(255, 69, 46, 244)),
+        body: Container(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              colors: [
+                const Color.fromARGB(255, 67, 9, 239), 
+                const Color.fromARGB(255, 76, 23, 248)
+                ],
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                ),
+          ),
+          child: const StartScreen(),
+        ),
       ),
-    )
+    ),
   );
 }
-
